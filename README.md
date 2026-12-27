@@ -1,16 +1,18 @@
-# checkout_payment_ui
+# flutter_payment_checkout
 
-A new Flutter project.
+A checkout and payment UI in Flutter: order summary, card entry with a credit-card form, saved-card selection and payment through Stripe, with Paymob among the supported payment providers.
 
-## Getting Started
+## Stack
 
-This project is a starting point for a Flutter application.
+- Flutter / Dart
+- flutter_stripe, flutter_credit_card
+- flutter_bloc + bloc for state
+- Dio, dartz for the network layer
+- flutter_svg for the provider icons
 
-A few resources to get you started if this is your first Flutter project:
+## Running
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter pub get
+flutter run
+```
