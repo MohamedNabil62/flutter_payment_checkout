@@ -1,6 +1,5 @@
 import 'package:checkout_payment_ui/core/utils/styles.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/widgets.dart';
 
 class CustomButton extends StatelessWidget {
   const CustomButton({
@@ -17,7 +16,8 @@ class CustomButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return GestureDetector(
-      onTap: onTap,
+      // A second tap while a payment is running would start it twice.
+      onTap: isLoading ? null : onTap,
       child: Container(
         width: double.infinity,
         height: 60,

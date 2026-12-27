@@ -3,7 +3,7 @@ import 'package:checkout_payment_ui/Features/checkout/data/models/amount_model/d
 import 'package:checkout_payment_ui/Features/checkout/data/models/item_list_model/item.dart';
 import 'package:checkout_payment_ui/Features/checkout/data/models/item_list_model/item_list_model.dart';
 
-({AmountModel amount, ItemListModel itemList}) getTransctionsData() {
+({AmountModel amount, ItemListModel itemList}) getTransactionsData() {
   var amount = AmountModel(
       total: "100",
       currency: 'USD',

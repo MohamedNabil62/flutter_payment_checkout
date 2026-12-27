@@ -1,15 +1,15 @@
 import 'package:dio/dio.dart';
 
 class ApiService {
-  final Dio dio = Dio();
+  final Dio _dio = Dio();
 
-  Future<Response> post(
-      {required body,
+  Future<Response<dynamic>> post(
+      {required Map<String, dynamic> body,
       required String url,
       required String token,
       Map<String, String>? headers,
       String? contentType}) async {
-    var response = await dio.post(url,
+    final response = await _dio.post<dynamic>(url,
         data: body,
         options: Options(
           contentType: contentType,
